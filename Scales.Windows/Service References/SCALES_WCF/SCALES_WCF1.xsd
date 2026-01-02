@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" />
+  <xs:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:element name="DoWork">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DoWorkResponse">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Insert">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q1:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="InsertResult" nillable="true" type="q2:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Update">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q3:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="UpdateResult" nillable="true" type="q4:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertNull">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q5:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertNullResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="InsertNullResult" nillable="true" type="q6:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_ID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GROUP" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_IDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Scales_IDResult" nillable="true" type="q7:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_ALL">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="TI_FILT" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FI_INIC" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FI_FINA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_ALLResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Scales_ALLResult" nillable="true" type="q8:ArrayOfBE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_ALL_2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="TI_FILT" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FI_INIC" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FI_FINA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Scales_ALL_2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Scales_ALL_2Result" nillable="true" type="q9:ArrayOfBE_SCALE" />
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="_Respu" nillable="true" type="q10:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Insert_Log_User_Impr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q11:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Insert_Log_User_ImprResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Insert_Log_User_ImprResult" nillable="true" type="q12:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Historial_Impresion">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GROUP" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GUIA" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_MANI" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Historial_ImpresionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Historial_ImpresionResult" nillable="true" type="q13:ArrayOfBE_SCALE" />
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="_Respu" nillable="true" type="q14:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Ultimo_Grupo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Ultimo_GrupoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Ultimo_GrupoResult" nillable="true" type="q15:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Usuario_Hermes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ICO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ICO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_MANI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GRUPO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="IIP" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ICOM" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Usuario_HermesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Usuario_HermesResult" nillable="true" type="q16:BE_USER" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_Expo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ICO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ICO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_ExpoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Data_ExpoResult" nillable="true" type="q17:BE_EXPO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_Estimado">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_EstimadoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Data_EstimadoResult" nillable="true" type="q18:BE_ESTIMADO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_SHC">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_SHCResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Data_SHCResult" nillable="true" type="q19:BE_ESTIMADO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_GUIA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ICO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ICO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_MANI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_GUIAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Data_GUIAResult" nillable="true" type="q20:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TimeClose">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TimeCloseResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="TimeCloseResult" nillable="true" type="q21:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CargaInicial">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="_BE_INIC" nillable="true" type="q22:BE_INIC" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CargaInicialResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="CargaInicialResult" nillable="true" type="q23:BE_INIC" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Rol_User">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="_BE_USER" nillable="true" type="q24:BE_USER" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Rol_UserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Rol_UserResult" nillable="true" type="q25:BE_USER" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegistrarValidaDua">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="arrParametros" nillable="true" type="q26:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegistrarValidaDuaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="RegistrarValidaDuaResult" type="xs:decimal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ObtenerGetValidaDua">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="arrParametros" nillable="true" type="q27:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ObtenerGetValidaDuaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ObtenerGetValidaDuaResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateValidaDua">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="arrParametros" nillable="true" type="q28:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateValidaDuaResponse">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetValidaRol">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="codUsuario" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetValidaRolResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetValidaRolResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_fecha_Impr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GROUP" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_MANI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="NU_GUIA_HIJA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_fecha_ImprResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_fecha_ImprResult" nillable="true" type="q29:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_GUIA_TRANS">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ICO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ICO_NEGO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_MANI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA_MADR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="INU_GUIA" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Data_GUIA_TRANSResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="Get_Data_GUIA_TRANSResult" nillable="true" type="q30:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ValidacionBD">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q31:BE_SCALE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ValidacionBDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="ValidacionBDResult" nillable="true" type="q32:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertLogValidacion">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="objScale" nillable="true" type="q33:BE_SCALE" />
+        <xs:element minOccurs="0" name="de_respuesta" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="de_comentario" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertLogValidacionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" minOccurs="0" name="InsertLogValidacionResult" nillable="true" type="q34:DbResult" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

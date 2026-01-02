@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="SCALES_WCF" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" />
+      <xsd:import schemaLocation="http://localhost:1841/SCALES_WCF.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ISCALES_WCF_DoWork_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoWork" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_DoWork_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoWorkResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Insert_InputMessage">
+    <wsdl:part name="parameters" element="tns:Insert" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Insert_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Update_InputMessage">
+    <wsdl:part name="parameters" element="tns:Update" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Update_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_InsertNull_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertNull" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_InsertNull_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertNullResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ID_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_ID" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_IDResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ALL_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_ALL" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ALL_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_ALLResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ALL_2_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_ALL_2" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Scales_ALL_2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Scales_ALL_2Response" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Insert_Log_User_Impr_InputMessage">
+    <wsdl:part name="parameters" element="tns:Insert_Log_User_Impr" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Insert_Log_User_Impr_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Insert_Log_User_ImprResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Historial_Impresion_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Historial_Impresion" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Historial_Impresion_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Historial_ImpresionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Ultimo_Grupo_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Ultimo_Grupo" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Ultimo_Grupo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Ultimo_GrupoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Usuario_Hermes_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Usuario_Hermes" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Usuario_Hermes_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Usuario_HermesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_Expo_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_Expo" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_Expo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_ExpoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_Estimado_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_Estimado" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_Estimado_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_EstimadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_SHC_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_SHC" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_SHC_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_SHCResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_GUIA_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_GUIA" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_GUIA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_GUIAResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_TimeClose_InputMessage">
+    <wsdl:part name="parameters" element="tns:TimeClose" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_TimeClose_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TimeCloseResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_CargaInicial_InputMessage">
+    <wsdl:part name="parameters" element="tns:CargaInicial" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_CargaInicial_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CargaInicialResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Rol_User_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Rol_User" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Rol_User_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Rol_UserResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_RegistrarValidaDua_InputMessage">
+    <wsdl:part name="parameters" element="tns:RegistrarValidaDua" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_RegistrarValidaDua_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegistrarValidaDuaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_ObtenerGetValidaDua_InputMessage">
+    <wsdl:part name="parameters" element="tns:ObtenerGetValidaDua" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_ObtenerGetValidaDua_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ObtenerGetValidaDuaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_UpdateValidaDua_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateValidaDua" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_UpdateValidaDua_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateValidaDuaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_GetValidaRol_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetValidaRol" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_GetValidaRol_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetValidaRolResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_fecha_Impr_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_fecha_Impr" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_fecha_Impr_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_fecha_ImprResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_GUIA_TRANS_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_GUIA_TRANS" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_Get_Data_GUIA_TRANS_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Data_GUIA_TRANSResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_ValidacionBD_InputMessage">
+    <wsdl:part name="parameters" element="tns:ValidacionBD" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_ValidacionBD_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ValidacionBDResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_InsertLogValidacion_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertLogValidacion" />
+  </wsdl:message>
+  <wsdl:message name="ISCALES_WCF_InsertLogValidacion_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertLogValidacionResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ISCALES_WCF">
+    <wsdl:operation name="DoWork">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/DoWork" message="tns:ISCALES_WCF_DoWork_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/DoWorkResponse" message="tns:ISCALES_WCF_DoWork_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Insert">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Insert" message="tns:ISCALES_WCF_Insert_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/InsertResponse" message="tns:ISCALES_WCF_Insert_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Update">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Update" message="tns:ISCALES_WCF_Update_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/UpdateResponse" message="tns:ISCALES_WCF_Update_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertNull">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/InsertNull" message="tns:ISCALES_WCF_InsertNull_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/InsertNullResponse" message="tns:ISCALES_WCF_InsertNull_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ID">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_ID" message="tns:ISCALES_WCF_Get_Scales_ID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_IDResponse" message="tns:ISCALES_WCF_Get_Scales_ID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ALL">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_ALL" message="tns:ISCALES_WCF_Get_Scales_ALL_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_ALLResponse" message="tns:ISCALES_WCF_Get_Scales_ALL_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ALL_2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_ALL_2" message="tns:ISCALES_WCF_Get_Scales_ALL_2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Scales_ALL_2Response" message="tns:ISCALES_WCF_Get_Scales_ALL_2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Insert_Log_User_Impr">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Insert_Log_User_Impr" message="tns:ISCALES_WCF_Insert_Log_User_Impr_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Insert_Log_User_ImprResponse" message="tns:ISCALES_WCF_Insert_Log_User_Impr_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Historial_Impresion">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Historial_Impresion" message="tns:ISCALES_WCF_Get_Historial_Impresion_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Historial_ImpresionResponse" message="tns:ISCALES_WCF_Get_Historial_Impresion_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Ultimo_Grupo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Ultimo_Grupo" message="tns:ISCALES_WCF_Get_Ultimo_Grupo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Ultimo_GrupoResponse" message="tns:ISCALES_WCF_Get_Ultimo_Grupo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Usuario_Hermes">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Usuario_Hermes" message="tns:ISCALES_WCF_Get_Usuario_Hermes_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Usuario_HermesResponse" message="tns:ISCALES_WCF_Get_Usuario_Hermes_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_Expo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_Expo" message="tns:ISCALES_WCF_Get_Data_Expo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_ExpoResponse" message="tns:ISCALES_WCF_Get_Data_Expo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_Estimado">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_Estimado" message="tns:ISCALES_WCF_Get_Data_Estimado_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_EstimadoResponse" message="tns:ISCALES_WCF_Get_Data_Estimado_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_SHC">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_SHC" message="tns:ISCALES_WCF_Get_Data_SHC_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_SHCResponse" message="tns:ISCALES_WCF_Get_Data_SHC_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_GUIA">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_GUIA" message="tns:ISCALES_WCF_Get_Data_GUIA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_GUIAResponse" message="tns:ISCALES_WCF_Get_Data_GUIA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TimeClose">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/TimeClose" message="tns:ISCALES_WCF_TimeClose_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/TimeCloseResponse" message="tns:ISCALES_WCF_TimeClose_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CargaInicial">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/CargaInicial" message="tns:ISCALES_WCF_CargaInicial_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/CargaInicialResponse" message="tns:ISCALES_WCF_CargaInicial_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Rol_User">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Rol_User" message="tns:ISCALES_WCF_Get_Rol_User_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Rol_UserResponse" message="tns:ISCALES_WCF_Get_Rol_User_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarValidaDua">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/RegistrarValidaDua" message="tns:ISCALES_WCF_RegistrarValidaDua_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/RegistrarValidaDuaResponse" message="tns:ISCALES_WCF_RegistrarValidaDua_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerGetValidaDua">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/ObtenerGetValidaDua" message="tns:ISCALES_WCF_ObtenerGetValidaDua_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/ObtenerGetValidaDuaResponse" message="tns:ISCALES_WCF_ObtenerGetValidaDua_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateValidaDua">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/UpdateValidaDua" message="tns:ISCALES_WCF_UpdateValidaDua_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/UpdateValidaDuaResponse" message="tns:ISCALES_WCF_UpdateValidaDua_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetValidaRol">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/GetValidaRol" message="tns:ISCALES_WCF_GetValidaRol_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/GetValidaRolResponse" message="tns:ISCALES_WCF_GetValidaRol_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_fecha_Impr">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_fecha_Impr" message="tns:ISCALES_WCF_Get_fecha_Impr_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_fecha_ImprResponse" message="tns:ISCALES_WCF_Get_fecha_Impr_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_GUIA_TRANS">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_GUIA_TRANS" message="tns:ISCALES_WCF_Get_Data_GUIA_TRANS_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/Get_Data_GUIA_TRANSResponse" message="tns:ISCALES_WCF_Get_Data_GUIA_TRANS_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidacionBD">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/ValidacionBD" message="tns:ISCALES_WCF_ValidacionBD_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/ValidacionBDResponse" message="tns:ISCALES_WCF_ValidacionBD_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertLogValidacion">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISCALES_WCF/InsertLogValidacion" message="tns:ISCALES_WCF_InsertLogValidacion_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISCALES_WCF/InsertLogValidacionResponse" message="tns:ISCALES_WCF_InsertLogValidacion_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IsrvScales" type="tns:ISCALES_WCF">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="DoWork">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/DoWork" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Insert">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Insert" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Update">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Update" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertNull">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/InsertNull" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ID">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Scales_ID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ALL">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Scales_ALL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Scales_ALL_2">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Scales_ALL_2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Insert_Log_User_Impr">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Insert_Log_User_Impr" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Historial_Impresion">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Historial_Impresion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Ultimo_Grupo">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Ultimo_Grupo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Usuario_Hermes">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Usuario_Hermes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_Expo">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Data_Expo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_Estimado">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Data_Estimado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_SHC">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Data_SHC" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_GUIA">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Data_GUIA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TimeClose">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/TimeClose" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CargaInicial">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/CargaInicial" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Rol_User">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Rol_User" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarValidaDua">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/RegistrarValidaDua" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerGetValidaDua">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/ObtenerGetValidaDua" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateValidaDua">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/UpdateValidaDua" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetValidaRol">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/GetValidaRol" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_fecha_Impr">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_fecha_Impr" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Data_GUIA_TRANS">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/Get_Data_GUIA_TRANS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidacionBD">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/ValidacionBD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertLogValidacion">
+      <soap:operation soapAction="http://tempuri.org/ISCALES_WCF/InsertLogValidacion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SCALES_WCF">
+    <wsdl:port name="BasicHttpBinding_IsrvScales" binding="tns:BasicHttpBinding_IsrvScales">
+      <soap:address location="http://localhost:1841/SCALES_WCF.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

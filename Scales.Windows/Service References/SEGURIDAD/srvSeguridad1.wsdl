@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="srvSeguridad" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsp:Policy wsu:Id="BasicHttpBinding_IsrvSeguridad_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="false" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" />
+      <xsd:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd6" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IsrvSeguridad_metValidar_Usuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_Usuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metValidar_Usuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_UsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EmpresasxCO_USUA_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EmpresasxCO_USUA" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EmpresasxCO_USUA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EmpresasxCO_USUAResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_SucursalesxCO_EMPRESA_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_SucursalesxCO_EMPRESA" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_SucursalesxCO_EMPRESA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_SucursalesxCO_EMPRESAResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_AplicacionesxCO_EMPRESA_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_AplicacionesxCO_EMPRESA" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_AplicacionesxCO_EMPRESA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_AplicacionesxCO_EMPRESAResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_OpcionesxCO_USUA_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_OpcionesxCO_USUA" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_OpcionesxCO_USUA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_OpcionesxCO_USUAResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_Encriptar_InputMessage">
+    <wsdl:part name="parameters" element="tns:Encriptar" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_Encriptar_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EncriptarResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_Desencriptar_InputMessage">
+    <wsdl:part name="parameters" element="tns:Desencriptar" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_Desencriptar_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DesencriptarResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_DatosPersonales_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_DatosPersonales" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_DatosPersonales_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_DatosPersonalesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_DatosPersonales_InputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_DatosPersonales" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_DatosPersonales_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_DatosPersonalesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListarPreguntasSecretas_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListarPreguntasSecretas" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListarPreguntasSecretas_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListarPreguntasSecretasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metRecuperar_Membresia_InputMessage">
+    <wsdl:part name="parameters" element="tns:metRecuperar_Membresia" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metRecuperar_Membresia_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metRecuperar_MembresiaResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEnvioCorreo_InputMessage">
+    <wsdl:part name="parameters" element="tns:metEnvioCorreo" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEnvioCorreo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metEnvioCorreoResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_MembresiaxPW_USUA_InputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_MembresiaxPW_USUA" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_MembresiaxPW_USUA_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_MembresiaxPW_USUAResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Session_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_Session" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Session_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_SessionResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_Session_InputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_Session" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_Session_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_SessionResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metValidar_Session_InputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_Session" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metValidar_Session_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_SessionResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEliminar_Session_InputMessage">
+    <wsdl:part name="parameters" element="tns:metEliminar_Session" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEliminar_Session_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metEliminar_SessionResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEnviar_Credenciales_InputMessage">
+    <wsdl:part name="parameters" element="tns:metEnviar_Credenciales" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metEnviar_Credenciales_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metEnviar_CredencialesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EntidadesAsignadasPorUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EntidadesAsignadasPorUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EntidadesAsignadasPorUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EntidadesAsignadasPorUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metInsertar_Membresia_InputMessage">
+    <wsdl:part name="parameters" element="tns:metInsertar_Membresia" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metInsertar_Membresia_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metInsertar_MembresiaResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_Membresia_InputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_Membresia" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metActualizar_Membresia_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metActualizar_MembresiaResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metValidar_Usuario_New_InputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_Usuario_New" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metValidar_Usuario_New_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metValidar_Usuario_NewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meActualizarEstadoEntidadUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:meActualizarEstadoEntidadUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meActualizarEstadoEntidadUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:meActualizarEstadoEntidadUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Membresias_Filtro_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_Membresias_Filtro" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Membresias_Filtro_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_Membresias_FiltroResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_RolesNoAsigxUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_RolesNoAsigxUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_RolesNoAsigxUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_RolesNoAsigxUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metInsertar_RolUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:metInsertar_RolUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metInsertar_RolUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metInsertar_RolUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_RolesAsigxUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_RolesAsigxUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_RolesAsigxUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_RolesAsigxUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meEliminarEntidadUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:meEliminarEntidadUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meEliminarEntidadUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:meEliminarEntidadUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meRegistrarEntidadUsuario_InputMessage">
+    <wsdl:part name="parameters" element="tns:meRegistrarEntidadUsuario" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meRegistrarEntidadUsuario_OutputMessage">
+    <wsdl:part name="parameters" element="tns:meRegistrarEntidadUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EntidadesAsignadasPorUsuarioTlmNet_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EntidadesAsignadasPorUsuarioTlmNet" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_EntidadesAsignadasPorUsuarioTlmNet_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EntidadesAsignadasPorUsuarioTlmNetResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meEliminarEntidadUsuarioTlmNet_InputMessage">
+    <wsdl:part name="parameters" element="tns:meEliminarEntidadUsuarioTlmNet" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meEliminarEntidadUsuarioTlmNet_OutputMessage">
+    <wsdl:part name="parameters" element="tns:meEliminarEntidadUsuarioTlmNetResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meRegistrarEntidadUsuarioTlmNet_InputMessage">
+    <wsdl:part name="parameters" element="tns:meRegistrarEntidadUsuarioTlmNet" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_meRegistrarEntidadUsuarioTlmNet_OutputMessage">
+    <wsdl:part name="parameters" element="tns:meRegistrarEntidadUsuarioTlmNetResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_TipoEntidad_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_TipoEntidad" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_TipoEntidad_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_TipoEntidadResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Entidades_InputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_Entidades" />
+  </wsdl:message>
+  <wsdl:message name="IsrvSeguridad_metListar_Entidades_OutputMessage">
+    <wsdl:part name="parameters" element="tns:metListar_EntidadesResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IsrvSeguridad">
+    <wsdl:operation name="metValidar_Usuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_Usuario" message="tns:IsrvSeguridad_metValidar_Usuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_UsuarioResponse" message="tns:IsrvSeguridad_metValidar_Usuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EmpresasxCO_USUA">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EmpresasxCO_USUA" message="tns:IsrvSeguridad_metListar_EmpresasxCO_USUA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EmpresasxCO_USUAResponse" message="tns:IsrvSeguridad_metListar_EmpresasxCO_USUA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_SucursalesxCO_EMPRESA">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_SucursalesxCO_EMPRESA" message="tns:IsrvSeguridad_metListar_SucursalesxCO_EMPRESA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_SucursalesxCO_EMPRESAResponse" message="tns:IsrvSeguridad_metListar_SucursalesxCO_EMPRESA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_AplicacionesxCO_EMPRESA">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_AplicacionesxCO_EMPRESA" message="tns:IsrvSeguridad_metListar_AplicacionesxCO_EMPRESA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_AplicacionesxCO_EMPRESAResponse" message="tns:IsrvSeguridad_metListar_AplicacionesxCO_EMPRESA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_OpcionesxCO_USUA">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_OpcionesxCO_USUA" message="tns:IsrvSeguridad_metListar_OpcionesxCO_USUA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_OpcionesxCO_USUAResponse" message="tns:IsrvSeguridad_metListar_OpcionesxCO_USUA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Encriptar">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/Encriptar" message="tns:IsrvSeguridad_Encriptar_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/EncriptarResponse" message="tns:IsrvSeguridad_Encriptar_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Desencriptar">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/Desencriptar" message="tns:IsrvSeguridad_Desencriptar_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/DesencriptarResponse" message="tns:IsrvSeguridad_Desencriptar_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_DatosPersonales">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_DatosPersonales" message="tns:IsrvSeguridad_metListar_DatosPersonales_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_DatosPersonalesResponse" message="tns:IsrvSeguridad_metListar_DatosPersonales_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_DatosPersonales">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_DatosPersonales" message="tns:IsrvSeguridad_metActualizar_DatosPersonales_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_DatosPersonalesResponse" message="tns:IsrvSeguridad_metActualizar_DatosPersonales_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListarPreguntasSecretas">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListarPreguntasSecretas" message="tns:IsrvSeguridad_metListarPreguntasSecretas_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListarPreguntasSecretasResponse" message="tns:IsrvSeguridad_metListarPreguntasSecretas_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metRecuperar_Membresia">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metRecuperar_Membresia" message="tns:IsrvSeguridad_metRecuperar_Membresia_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metRecuperar_MembresiaResponse" message="tns:IsrvSeguridad_metRecuperar_Membresia_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metEnvioCorreo">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metEnvioCorreo" message="tns:IsrvSeguridad_metEnvioCorreo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metEnvioCorreoResponse" message="tns:IsrvSeguridad_metEnvioCorreo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_MembresiaxPW_USUA">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_MembresiaxPW_USUA" message="tns:IsrvSeguridad_metActualizar_MembresiaxPW_USUA_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_MembresiaxPW_USUAResponse" message="tns:IsrvSeguridad_metActualizar_MembresiaxPW_USUA_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Session">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_Session" message="tns:IsrvSeguridad_metListar_Session_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_SessionResponse" message="tns:IsrvSeguridad_metListar_Session_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_Session">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_Session" message="tns:IsrvSeguridad_metActualizar_Session_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_SessionResponse" message="tns:IsrvSeguridad_metActualizar_Session_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metValidar_Session">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_Session" message="tns:IsrvSeguridad_metValidar_Session_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_SessionResponse" message="tns:IsrvSeguridad_metValidar_Session_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metEliminar_Session">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metEliminar_Session" message="tns:IsrvSeguridad_metEliminar_Session_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metEliminar_SessionResponse" message="tns:IsrvSeguridad_metEliminar_Session_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metEnviar_Credenciales">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metEnviar_Credenciales" message="tns:IsrvSeguridad_metEnviar_Credenciales_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metEnviar_CredencialesResponse" message="tns:IsrvSeguridad_metEnviar_Credenciales_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EntidadesAsignadasPorUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuario" message="tns:IsrvSeguridad_metListar_EntidadesAsignadasPorUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuarioResponse" message="tns:IsrvSeguridad_metListar_EntidadesAsignadasPorUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metInsertar_Membresia">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metInsertar_Membresia" message="tns:IsrvSeguridad_metInsertar_Membresia_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metInsertar_MembresiaResponse" message="tns:IsrvSeguridad_metInsertar_Membresia_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_Membresia">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_Membresia" message="tns:IsrvSeguridad_metActualizar_Membresia_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metActualizar_MembresiaResponse" message="tns:IsrvSeguridad_metActualizar_Membresia_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metValidar_Usuario_New">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_Usuario_New" message="tns:IsrvSeguridad_metValidar_Usuario_New_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metValidar_Usuario_NewResponse" message="tns:IsrvSeguridad_metValidar_Usuario_New_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="meActualizarEstadoEntidadUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/meActualizarEstadoEntidadUsuario" message="tns:IsrvSeguridad_meActualizarEstadoEntidadUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/meActualizarEstadoEntidadUsuarioResponse" message="tns:IsrvSeguridad_meActualizarEstadoEntidadUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Membresias_Filtro">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_Membresias_Filtro" message="tns:IsrvSeguridad_metListar_Membresias_Filtro_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_Membresias_FiltroResponse" message="tns:IsrvSeguridad_metListar_Membresias_Filtro_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_RolesNoAsigxUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_RolesNoAsigxUsuario" message="tns:IsrvSeguridad_metListar_RolesNoAsigxUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_RolesNoAsigxUsuarioResponse" message="tns:IsrvSeguridad_metListar_RolesNoAsigxUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metInsertar_RolUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metInsertar_RolUsuario" message="tns:IsrvSeguridad_metInsertar_RolUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metInsertar_RolUsuarioResponse" message="tns:IsrvSeguridad_metInsertar_RolUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_RolesAsigxUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_RolesAsigxUsuario" message="tns:IsrvSeguridad_metListar_RolesAsigxUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_RolesAsigxUsuarioResponse" message="tns:IsrvSeguridad_metListar_RolesAsigxUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="meEliminarEntidadUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuario" message="tns:IsrvSeguridad_meEliminarEntidadUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuarioResponse" message="tns:IsrvSeguridad_meEliminarEntidadUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="meRegistrarEntidadUsuario">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuario" message="tns:IsrvSeguridad_meRegistrarEntidadUsuario_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuarioResponse" message="tns:IsrvSeguridad_meRegistrarEntidadUsuario_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EntidadesAsignadasPorUsuarioTlmNet">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuarioTlmNet" message="tns:IsrvSeguridad_metListar_EntidadesAsignadasPorUsuarioTlmNet_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuarioTlmNetResponse" message="tns:IsrvSeguridad_metListar_EntidadesAsignadasPorUsuarioTlmNet_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="meEliminarEntidadUsuarioTlmNet">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuarioTlmNet" message="tns:IsrvSeguridad_meEliminarEntidadUsuarioTlmNet_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuarioTlmNetResponse" message="tns:IsrvSeguridad_meEliminarEntidadUsuarioTlmNet_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="meRegistrarEntidadUsuarioTlmNet">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuarioTlmNet" message="tns:IsrvSeguridad_meRegistrarEntidadUsuarioTlmNet_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuarioTlmNetResponse" message="tns:IsrvSeguridad_meRegistrarEntidadUsuarioTlmNet_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_TipoEntidad">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_TipoEntidad" message="tns:IsrvSeguridad_metListar_TipoEntidad_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_TipoEntidadResponse" message="tns:IsrvSeguridad_metListar_TipoEntidad_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Entidades">
+      <wsdl:input wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_Entidades" message="tns:IsrvSeguridad_metListar_Entidades_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IsrvSeguridad/metListar_EntidadesResponse" message="tns:IsrvSeguridad_metListar_Entidades_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IsrvSeguridad" type="tns:IsrvSeguridad">
+    <wsp:PolicyReference URI="#BasicHttpBinding_IsrvSeguridad_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="metValidar_Usuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metValidar_Usuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EmpresasxCO_USUA">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_EmpresasxCO_USUA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_SucursalesxCO_EMPRESA">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_SucursalesxCO_EMPRESA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_AplicacionesxCO_EMPRESA">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_AplicacionesxCO_EMPRESA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_OpcionesxCO_USUA">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_OpcionesxCO_USUA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Encriptar">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/Encriptar" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Desencriptar">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/Desencriptar" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_DatosPersonales">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_DatosPersonales" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_DatosPersonales">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metActualizar_DatosPersonales" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListarPreguntasSecretas">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListarPreguntasSecretas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metRecuperar_Membresia">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metRecuperar_Membresia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metEnvioCorreo">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metEnvioCorreo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_MembresiaxPW_USUA">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metActualizar_MembresiaxPW_USUA" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Session">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_Session" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_Session">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metActualizar_Session" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metValidar_Session">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metValidar_Session" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metEliminar_Session">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metEliminar_Session" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metEnviar_Credenciales">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metEnviar_Credenciales" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EntidadesAsignadasPorUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metInsertar_Membresia">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metInsertar_Membresia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metActualizar_Membresia">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metActualizar_Membresia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metValidar_Usuario_New">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metValidar_Usuario_New" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="meActualizarEstadoEntidadUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/meActualizarEstadoEntidadUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Membresias_Filtro">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_Membresias_Filtro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_RolesNoAsigxUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_RolesNoAsigxUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metInsertar_RolUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metInsertar_RolUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_RolesAsigxUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_RolesAsigxUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="meEliminarEntidadUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="meRegistrarEntidadUsuario">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_EntidadesAsignadasPorUsuarioTlmNet">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_EntidadesAsignadasPorUsuarioTlmNet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="meEliminarEntidadUsuarioTlmNet">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/meEliminarEntidadUsuarioTlmNet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="meRegistrarEntidadUsuarioTlmNet">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/meRegistrarEntidadUsuarioTlmNet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_TipoEntidad">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_TipoEntidad" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="metListar_Entidades">
+      <soap:operation soapAction="http://tempuri.org/IsrvSeguridad/metListar_Entidades" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="srvSeguridad">
+    <wsdl:port name="BasicHttpBinding_IsrvSeguridad" binding="tns:BasicHttpBinding_IsrvSeguridad">
+      <soap:address location="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

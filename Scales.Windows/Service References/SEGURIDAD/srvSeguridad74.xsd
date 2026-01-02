@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" />
+  <xs:complexType name="beTTTIPO_MEMBRESIA">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q1:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_TIPO_MEMBRESIA" type="xs:int" />
+          <xs:element minOccurs="0" name="DE_TIPO_MEMBRESIA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ROL_TIPO_MEMBRESIA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TTTIPO_MEMBRESIA" nillable="true" type="tns:beTTTIPO_MEMBRESIA" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTTTIPO_MEMBRESIA" nillable="true" type="tns:beTTTIPO_MEMBRESIA" />
+</xs:schema>

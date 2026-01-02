@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="6ae38558-f972-4495-a269-f3a3d1439175" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.ArrayList" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:1841/SCALES_WCF.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="SCALES_WCF.wsdl" MetadataType="Wsdl" ID="18515c1d-6161-460a-9dd0-e4d492a57e7e" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?wsdl" />
+    <MetadataFile FileName="SCALES_WCF.xsd" MetadataType="Schema" ID="7b4d4a2e-d2a3-4e12-9c9c-cbb174749425" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?xsd=xsd1" />
+    <MetadataFile FileName="SCALES_WCF1.xsd" MetadataType="Schema" ID="2903b455-7bbb-457c-82ff-f81aa1c5a144" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?xsd=xsd0" />
+    <MetadataFile FileName="SCALES_WCF.disco" MetadataType="Disco" ID="84f12df5-2a49-4eda-92e3-85346aa0e502" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?disco" />
+    <MetadataFile FileName="SCALES_WCF2.xsd" MetadataType="Schema" ID="fdba2b70-ba78-4e11-8c4e-62b9e766db84" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?xsd=xsd2" />
+    <MetadataFile FileName="SCALES_WCF3.xsd" MetadataType="Schema" ID="4b7637b9-bd79-4fba-a62d-08a915e87764" SourceId="1" SourceUrl="http://localhost:1841/SCALES_WCF.svc?xsd=xsd3" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

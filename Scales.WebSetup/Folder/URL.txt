@@ -1,0 +1,1 @@
+http://172.16.29.119:8989/?cmd=scl&prm1=&prm2=077700001235&prm3=077700001235&prm4=LIM&prm5=\\TAPRCPRD\Hermes4Share\HL\Scales&prm6=prueba.SCL&prm7=45&prm8=HUGO MEDINA&prm9=201500000001234&prm10=COM1

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" />
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" />
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" />
+  <xs:complexType name="beTM_USUARIO">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q1:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AL_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CO_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+          <xs:element minOccurs="0" name="TM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+          <xs:element minOccurs="0" name="TM_MEMBRESIA" nillable="true" type="tns:beTM_MEMBRESIA" />
+          <xs:element minOccurs="0" name="TM_OPCION" nillable="true" type="tns:beTM_OPCION" />
+          <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TM_PAIS" nillable="true" type="q2:beTM_PAIS" />
+          <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" minOccurs="0" name="TTTIPO_MEMBRESIA" nillable="true" type="q3:beTTTIPO_MEMBRESIA" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+  <xs:complexType name="beTM_APLICACION">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q4="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q4:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AB_APLICACION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CO_APLICACION" type="xs:int" />
+          <xs:element minOccurs="0" name="NO_APLICACION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NO_TI_NEGOCIO" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RT_RECURSOS" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TI_NEGOCIO" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+          <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TTTIPO_APLICACION" nillable="true" type="q5:beTTTIPO_APLICACION" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+  <xs:complexType name="beTM_EMPRESA">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q6="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q6:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_EMPRESA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LG_EMPRESA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NO_EMPRESA" nillable="true" type="xs:string" />
+          <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TM_PAIS" nillable="true" type="q7:beTM_PAIS" />
+          <xs:element minOccurs="0" name="TM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+  <xs:complexType name="beTM_MEMBRESIA">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q8="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q8:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AM_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="APP_SOURCE" type="xs:boolean" />
+          <xs:element minOccurs="0" name="AP_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CO_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DE_DIRECCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DNI_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FE_INI_CADUCIDAD_PW" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="NO_EMAIL" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NO_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NUMERO_RUC" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NU_TELEFONO" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PG_SECRETA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PW_USUA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RP_SECRETA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ST_APROBACION" type="xs:boolean" />
+          <xs:element minOccurs="0" name="ST_DEFECTO" type="xs:int" />
+          <xs:element minOccurs="0" name="TI_BUSQ" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TM_CADUCIDAD_PW" type="xs:int" />
+          <xs:element minOccurs="0" name="TM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+          <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TM_PAIS" nillable="true" type="q9:beTM_PAIS" />
+          <xs:element minOccurs="0" name="TM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+          <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros" minOccurs="0" name="TTTIPO_MEMBRESIA" nillable="true" type="q10:beTTTIPO_MEMBRESIA" />
+          <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TTTIPO_PREGSECRETA" nillable="true" type="q11:beTTTIPO_PREGSECRETA" />
+          <xs:element minOccurs="0" name="encriptar" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_MEMBRESIA" nillable="true" type="tns:beTM_MEMBRESIA" />
+  <xs:complexType name="beTM_OPCION">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q12="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q12:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AB_OPCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CO_NIVEL" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CO_OPCION" type="xs:int" />
+          <xs:element minOccurs="0" name="CO_OPCION_PADRE" type="xs:int" />
+          <xs:element minOccurs="0" name="DES_OPCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IMG_OPCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NO_OPCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NU_ORDEN" type="xs:int" />
+          <xs:element minOccurs="0" name="RT_OPCION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TI_OPEN" type="xs:int" />
+          <xs:element minOccurs="0" name="TI_PAR_RUTA" type="xs:int" />
+          <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="TMNIVEL_OPCION" nillable="true" type="q13:beTMNIVEL_OPCION" />
+          <xs:element minOccurs="0" name="TM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+          <xs:element minOccurs="0" name="TM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+          <xs:element minOccurs="0" name="list_TM_OPCION" nillable="true" type="tns:ArrayOfbeTM_OPCION" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_OPCION" nillable="true" type="tns:beTM_OPCION" />
+  <xs:complexType name="ArrayOfbeTM_OPCION">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_OPCION" nillable="true" type="tns:beTM_OPCION" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_OPCION" nillable="true" type="tns:ArrayOfbeTM_OPCION" />
+  <xs:complexType name="ArrayOfbeTM_EMPRESA">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_EMPRESA" nillable="true" type="tns:ArrayOfbeTM_EMPRESA" />
+  <xs:complexType name="beTM_SUCURSAL">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q14="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q14:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_SUCURSAL" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NO_SUCURSAL" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TM_EMPRESA" nillable="true" type="tns:beTM_EMPRESA" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_SUCURSAL" nillable="true" type="tns:beTM_SUCURSAL" />
+  <xs:complexType name="ArrayOfbeTM_SUCURSAL">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_SUCURSAL" nillable="true" type="tns:beTM_SUCURSAL" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_SUCURSAL" nillable="true" type="tns:ArrayOfbeTM_SUCURSAL" />
+  <xs:complexType name="ArrayOfbeTM_APLICACION">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_APLICACION" nillable="true" type="tns:ArrayOfbeTM_APLICACION" />
+  <xs:complexType name="beMCO_TC_CORREO_CFN">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ASUNTO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BODY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BODYHTML" type="xs:boolean" />
+      <xs:element minOccurs="0" name="DESTINATARIO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PUERTO" type="xs:int" />
+      <xs:element minOccurs="0" name="REMITENTE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SERVIDOR" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="beMCO_TC_CORREO_CFN" nillable="true" type="tns:beMCO_TC_CORREO_CFN" />
+  <xs:complexType name="beTM_SESSION">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AL_USUA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_SESSION" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FE_ANT_LOGUEO" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="FE_ULT_LOGUEO" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="HO_ANT_LOGUEO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HO_ULT_LOGUEO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IP_ANT_CLIENTE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IP_CLIENTE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="KY_SESSION" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_ANT_USUAPC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_USUAPC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PC_ANT_CLIENTE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PC_CLIENTE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ST_SESSION" type="xs:boolean" />
+      <xs:element minOccurs="0" name="TI_MENU" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TM_ANT_OPCION" nillable="true" type="tns:beTM_OPCION" />
+      <xs:element minOccurs="0" name="TM_ANT_SUCURSAL" nillable="true" type="tns:beTM_SUCURSAL" />
+      <xs:element minOccurs="0" name="TM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+      <xs:element minOccurs="0" name="TM_MEMBRESIA" nillable="true" type="tns:beTM_MEMBRESIA" />
+      <xs:element minOccurs="0" name="TM_OPCION" nillable="true" type="tns:beTM_OPCION" />
+      <xs:element minOccurs="0" name="TM_SUCURSAL" nillable="true" type="tns:beTM_SUCURSAL" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="beTM_SESSION" nillable="true" type="tns:beTM_SESSION" />
+  <xs:complexType name="ArrayOfbeTM_SESSION">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_SESSION" nillable="true" type="tns:beTM_SESSION" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_SESSION" nillable="true" type="tns:ArrayOfbeTM_SESSION" />
+  <xs:complexType name="ArrayOfbeENTIDAD">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beENTIDAD" nillable="true" type="tns:beENTIDAD" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeENTIDAD" nillable="true" type="tns:ArrayOfbeENTIDAD" />
+  <xs:complexType name="beENTIDAD">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CODIGO_ENTIDAD" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EstadoBusqueda" type="xs:int" />
+      <xs:element minOccurs="0" name="IDENTIFICADOR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NOMBRE_ENTIDAD" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RUC_ENTIDAD" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TIPO_ENTIDAD" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="beENTIDAD" nillable="true" type="tns:beENTIDAD" />
+  <xs:complexType name="ArrayOfbeTM_MEMBRESIA">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_MEMBRESIA" nillable="true" type="tns:beTM_MEMBRESIA" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_MEMBRESIA" nillable="true" type="tns:ArrayOfbeTM_MEMBRESIA" />
+  <xs:complexType name="beTM_ROL">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q15="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q15:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_ROL" type="xs:int" />
+          <xs:element minOccurs="0" name="NO_ROL" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TM_APLICACION" nillable="true" type="tns:beTM_APLICACION" />
+          <xs:element minOccurs="0" name="TM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_ROL" nillable="true" type="tns:beTM_ROL" />
+  <xs:complexType name="ArrayOfbeTM_ROL">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_ROL" nillable="true" type="tns:beTM_ROL" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_ROL" nillable="true" type="tns:ArrayOfbeTM_ROL" />
+  <xs:complexType name="beTD_ROLUSUARIO">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q16="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q16:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="TM_ROL" nillable="true" type="tns:beTM_ROL" />
+          <xs:element minOccurs="0" name="TM_SUCURSAL" nillable="true" type="tns:beTM_SUCURSAL" />
+          <xs:element minOccurs="0" name="TM_USUARIO" nillable="true" type="tns:beTM_USUARIO" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTD_ROLUSUARIO" nillable="true" type="tns:beTD_ROLUSUARIO" />
+  <xs:complexType name="ArrayOfbeENTIDAD_USUARIO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beENTIDAD_USUARIO" nillable="true" type="tns:beENTIDAD_USUARIO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeENTIDAD_USUARIO" nillable="true" type="tns:ArrayOfbeENTIDAD_USUARIO" />
+  <xs:complexType name="beENTIDAD_USUARIO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AL_USUA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_ENTI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_USUA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_USUA_CREA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_USUA_MODI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NUMERO_RUC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ST_REGISTRO" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TI_ENTI" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="beENTIDAD_USUARIO" nillable="true" type="tns:beENTIDAD_USUARIO" />
+  <xs:complexType name="ArrayOfbeENTIDAD_TIPO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beENTIDAD_TIPO" nillable="true" type="tns:beENTIDAD_TIPO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeENTIDAD_TIPO" nillable="true" type="tns:ArrayOfbeENTIDAD_TIPO" />
+  <xs:complexType name="beENTIDAD_TIPO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CODIGO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CODIGO_TIPO" type="xs:int" />
+      <xs:element minOccurs="0" name="IDENTIFICADOR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NOMBRE_TIPO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NOMBRE_TIPO_HERMES" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NOMBRE_TIPO_SIOP" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="beENTIDAD_TIPO" nillable="true" type="tns:beENTIDAD_TIPO" />
+</xs:schema>

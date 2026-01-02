@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" />
+  <xs:complexType name="beTM_OPCION_Consulta">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" base="q1:beTM_OPCION">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_TIPO_ACCION" type="xs:int" />
+          <xs:element minOccurs="0" name="RT_BASE" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RT_RECURSOS" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_OPCION_Consulta" nillable="true" type="tns:beTM_OPCION_Consulta" />
+  <xs:complexType name="ArrayOfbeTM_OPCION_Consulta">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTM_OPCION_Consulta" nillable="true" type="tns:beTM_OPCION_Consulta" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTM_OPCION_Consulta" nillable="true" type="tns:ArrayOfbeTM_OPCION_Consulta" />
+</xs:schema>

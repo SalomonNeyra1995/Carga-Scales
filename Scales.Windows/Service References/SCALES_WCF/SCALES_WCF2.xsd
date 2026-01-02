@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Scales.Bussines.Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="BE_SCALE">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BLOQUEO_IRM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_ENTI_LINE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_PARI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_TERM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CT_IMPR" type="xs:int" />
+      <xs:element minOccurs="0" name="DE_CONS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_ENTI_LINE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_FILE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_OBSE_0001" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_OBSE_0002" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_OBSE_0003" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_OBSE_0004" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_PATH" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_PUER" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_TI_CARG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DI_DEST" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ES_PAQUE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ES_TRAN_BORD" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FE_IMPR" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="FE_REGI" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="FE_USER_CREA" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="FE_USER_MODI" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="IP_BALZ" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="KG_RECI" type="xs:decimal" />
+      <xs:element minOccurs="0" name="KG_TARA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MOTIVO_IMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_EXPOR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_USER_CREA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_USER_IMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NO_USER_MODI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_BULT" type="xs:int" />
+      <xs:element minOccurs="0" name="NU_GROUP" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_GUIA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_GUIA_MADR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_GUIA_REF" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_GUIA_TRANS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_IMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_MANI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_PUER_COM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SIN_ETI_HOU" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ST_CARG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ST_REGI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TI_CARG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TI_CLAS_EXPO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TI_RANGO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TP_CARG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TP_PARI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TP_TARA" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_SCALE" nillable="true" type="tns:BE_SCALE" />
+  <xs:complexType name="DbResult">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Message" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Value" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DbResult" nillable="true" type="tns:DbResult" />
+  <xs:complexType name="ArrayOfBE_SCALE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="BE_SCALE" nillable="true" type="tns:BE_SCALE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBE_SCALE" nillable="true" type="tns:ArrayOfBE_SCALE" />
+  <xs:complexType name="BE_USER">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CO_APLI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_TERM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_USER" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_APLI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_USER" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PIN_HERMES" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ROLES" nillable="true" type="tns:ArrayOfBE_ROL" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_USER" nillable="true" type="tns:BE_USER" />
+  <xs:complexType name="ArrayOfBE_ROL">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="BE_ROL" nillable="true" type="tns:BE_ROL" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBE_ROL" nillable="true" type="tns:ArrayOfBE_ROL" />
+  <xs:complexType name="BE_ROL">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CO_ROL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DE_ROL" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_ROL" nillable="true" type="tns:BE_ROL" />
+  <xs:complexType name="BE_EXPO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="NO_EXPO" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_EXPO" nillable="true" type="tns:BE_EXPO" />
+  <xs:complexType name="BE_ESTIMADO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BULTO_ESPERADO" type="xs:int" />
+      <xs:element minOccurs="0" name="PESO_ESPERADO" type="xs:double" />
+      <xs:element minOccurs="0" name="SHC" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_ESTIMADO" nillable="true" type="tns:BE_ESTIMADO" />
+  <xs:complexType name="BE_INIC">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BALANZA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="COM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CO_NEGO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GUIA_BLO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IP" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MSG_BLO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_COPIAS_EXPO" type="xs:int" />
+      <xs:element minOccurs="0" name="NU_COPIAS_IMPO" type="xs:int" />
+      <xs:element minOccurs="0" name="NU_GUIA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_GUIA_MADR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_MANI" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NU_VERSION" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TI_CARG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TI_CLOSE_EXPO" type="xs:int" />
+      <xs:element minOccurs="0" name="TI_CLOSE_IMPO" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BE_INIC" nillable="true" type="tns:BE_INIC" />
+</xs:schema>

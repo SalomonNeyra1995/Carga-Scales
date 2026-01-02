@@ -1,0 +1,4 @@
+﻿[*.cs]
+
+# CS1705: El ensamblado 'Telerik.WinControls.Themes.TelerikMetroTouch' con la identidad 'Telerik.WinControls.Themes.TelerikMetroTouch, Version=2015.3.1104.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e' usa 'Telerik.WinControls, Version=2015.3.1104.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e', que tiene una versión superior a la del ensamblado 'Telerik.WinControls' al que se hace referencia y que tiene la identidad 'Telerik.WinControls, Version=2012.1.321.20, Culture=neutral, PublicKeyToken=5bb2a467cbec794e'
+dotnet_diagnostic.CS1705.severity = error

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" />
+  <xs:complexType name="beTM_PAIS">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q1:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_PAIS" type="xs:int" />
+          <xs:element minOccurs="0" name="NO_PAIS" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTM_PAIS" nillable="true" type="tns:beTM_PAIS" />
+  <xs:complexType name="beTTTIPO_APLICACION">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q2="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q2:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_TIPO_APLICACION" type="xs:int" />
+          <xs:element minOccurs="0" name="NO_TIPO_APLICACION" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TI_NEGOCIO" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTTTIPO_APLICACION" nillable="true" type="tns:beTTTIPO_APLICACION" />
+  <xs:complexType name="beTTTIPO_PREGSECRETA">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q3="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q3:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_PREGUNTA" type="xs:int" />
+          <xs:element minOccurs="0" name="DE_PREGUNTA" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTTTIPO_PREGSECRETA" nillable="true" type="tns:beTTTIPO_PREGSECRETA" />
+  <xs:complexType name="beTMNIVEL_OPCION">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q4="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Auditoria" base="q4:beTM_AUDITORIA">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CO_NIVEL" type="xs:int" />
+          <xs:element minOccurs="0" name="NO_NIVEL" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="beTMNIVEL_OPCION" nillable="true" type="tns:beTMNIVEL_OPCION" />
+  <xs:complexType name="ArrayOfbeTTTIPO_PREGSECRETA">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="beTTTIPO_PREGSECRETA" nillable="true" type="tns:beTTTIPO_PREGSECRETA" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfbeTTTIPO_PREGSECRETA" nillable="true" type="tns:ArrayOfbeTTTIPO_PREGSECRETA" />
+</xs:schema>

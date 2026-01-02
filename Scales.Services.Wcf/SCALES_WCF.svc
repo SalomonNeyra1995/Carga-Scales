@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="Scales.Services.Wcf.SCALES_WCF" CodeBehind="SCALES_WCF.svc.cs" %>

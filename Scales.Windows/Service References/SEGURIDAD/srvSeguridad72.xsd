@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" />
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd6" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" />
+  <xs:import schemaLocation="https://services.talma.com.pe:8015/srvSSG/Contratos/srvSeguridad.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" />
+  <xs:element name="metValidar_Usuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="psusuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="psclave" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metValidar_UsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metValidar_UsuarioResult" type="xs:boolean" />
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q1:beTM_USUARIO" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EmpresasxCO_USUA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q2:beTM_EMPRESA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EmpresasxCO_USUAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_EmpresasxCO_USUAResult" nillable="true" type="q3:ArrayOfbeTM_EMPRESA" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_SucursalesxCO_EMPRESA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q4:beTM_SUCURSAL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_SucursalesxCO_EMPRESAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_SucursalesxCO_EMPRESAResult" nillable="true" type="q5:ArrayOfbeTM_SUCURSAL" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_AplicacionesxCO_EMPRESA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q6:beTM_APLICACION" />
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oeU" nillable="true" type="q7:beTM_USUARIO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_AplicacionesxCO_EMPRESAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_AplicacionesxCO_EMPRESAResult" nillable="true" type="q8:ArrayOfbeTM_APLICACION" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_OpcionesxCO_USUA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" minOccurs="0" name="oe" nillable="true" type="q9:beTM_OPCION_Consulta" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_OpcionesxCO_USUAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Consulta" minOccurs="0" name="metListar_OpcionesxCO_USUAResult" nillable="true" type="q10:ArrayOfbeTM_OPCION_Consulta" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Encriptar">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="textoQueEncriptaremos" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EncriptarResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="EncriptarResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Desencriptar">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="textoEncriptado" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DesencriptarResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DesencriptarResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_DatosPersonales">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q11:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_DatosPersonalesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_DatosPersonalesResult" nillable="true" type="q12:beTM_MEMBRESIA" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_DatosPersonales">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q13:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_DatosPersonalesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metActualizar_DatosPersonalesResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListarPreguntasSecretas">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="oe" nillable="true" type="q14:beTTTIPO_PREGSECRETA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListarPreguntasSecretasResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Maestros.Esquema" minOccurs="0" name="metListarPreguntasSecretasResult" nillable="true" type="q15:ArrayOfbeTTTIPO_PREGSECRETA" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metRecuperar_Membresia">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q16:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metRecuperar_MembresiaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metRecuperar_MembresiaResult" nillable="true" type="q17:beTM_MEMBRESIA" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEnvioCorreo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q18:beMCO_TC_CORREO_CFN" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEnvioCorreoResponse">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_MembresiaxPW_USUA">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q19:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_MembresiaxPW_USUAResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metActualizar_MembresiaxPW_USUAResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_Session">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="be" nillable="true" type="q20:beTM_SESSION" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_SessionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_SessionResult" nillable="true" type="q21:ArrayOfbeTM_SESSION" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_Session">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="be" nillable="true" type="q22:beTM_SESSION" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_SessionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metActualizar_SessionResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metValidar_Session">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="psUsuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="psClave" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metValidar_SessionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metValidar_SessionResult" nillable="true" type="q23:ArrayOfbeTM_SESSION" />
+        <xs:element minOccurs="0" name="bresult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="smensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEliminar_Session">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="be" nillable="true" type="q24:beTM_SESSION" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEliminar_SessionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metEliminar_SessionResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEnviar_Credenciales">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metEnviar_CredencialesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metEnviar_CredencialesResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EntidadesAsignadasPorUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EntidadesAsignadasPorUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_EntidadesAsignadasPorUsuarioResult" nillable="true" type="q25:ArrayOfbeENTIDAD" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metInsertar_Membresia">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q26:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metInsertar_MembresiaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metInsertar_MembresiaResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_Membresia">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q27:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metActualizar_MembresiaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metActualizar_MembresiaResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metValidar_Usuario_New">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="psusuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="psclave" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metValidar_Usuario_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metValidar_Usuario_NewResult" type="xs:boolean" />
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q28:beTM_USUARIO" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meActualizarEstadoEntidadUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="estado" type="xs:int" />
+        <xs:element minOccurs="0" name="codigoUsuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="codigoEntidad" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meActualizarEstadoEntidadUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="meActualizarEstadoEntidadUsuarioResult" type="xs:int" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_Membresias_Filtro">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q29:beTM_MEMBRESIA" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_Membresias_FiltroResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_Membresias_FiltroResult" nillable="true" type="q30:ArrayOfbeTM_MEMBRESIA" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_RolesNoAsigxUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q31:beTM_ROL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_RolesNoAsigxUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_RolesNoAsigxUsuarioResult" nillable="true" type="q32:ArrayOfbeTM_ROL" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metInsertar_RolUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q33:beTD_ROLUSUARIO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metInsertar_RolUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="metInsertar_RolUsuarioResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_RolesAsigxUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="oe" nillable="true" type="q34:beTM_ROL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_RolesAsigxUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_RolesAsigxUsuarioResult" nillable="true" type="q35:ArrayOfbeTM_ROL" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meEliminarEntidadUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="codigo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tipoEntidad" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meEliminarEntidadUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="meEliminarEntidadUsuarioResult" type="xs:int" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meRegistrarEntidadUsuario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="entidades" nillable="true" type="q36:ArrayOfbeENTIDAD_USUARIO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meRegistrarEntidadUsuarioResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="meRegistrarEntidadUsuarioResult" type="xs:int" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EntidadesAsignadasPorUsuarioTlmNet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EntidadesAsignadasPorUsuarioTlmNetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_EntidadesAsignadasPorUsuarioTlmNetResult" nillable="true" type="q37:ArrayOfbeENTIDAD" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meEliminarEntidadUsuarioTlmNet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="codigo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tipoEntidad" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meEliminarEntidadUsuarioTlmNetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="meEliminarEntidadUsuarioTlmNetResult" type="xs:int" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meRegistrarEntidadUsuarioTlmNet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="entidades" nillable="true" type="q38:ArrayOfbeENTIDAD_USUARIO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="meRegistrarEntidadUsuarioTlmNetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="meRegistrarEntidadUsuarioTlmNetResult" type="xs:int" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_TipoEntidad">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_TipoEntidadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_TipoEntidadResult" nillable="true" type="q39:ArrayOfbeENTIDAD_TIPO" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_Entidades">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="indicador" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="coTipoEntidad" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="criterio" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CO_EMPR" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pageIndex" type="xs:int" />
+        <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="metListar_EntidadesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/Talma.SIOP.SECU.Entidades.Seguridad.Esquema" minOccurs="0" name="metListar_EntidadesResult" nillable="true" type="q40:ArrayOfbeENTIDAD" />
+        <xs:element minOccurs="0" name="psmensaje" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="totalRegistros" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
